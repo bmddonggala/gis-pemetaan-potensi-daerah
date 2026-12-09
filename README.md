@@ -17,7 +17,7 @@ Aplikasi web *full-stack* untuk mengelola dan menampilkan peta interaktif potens
 ## Panduan Singkat Menjalankan Lokal
 1. **Clone / Unduh Source Code**
    ```bash
-   git clone [https://github.com/bmddonggala/gis-pemetaan-potensi-daerah.git](https://github.com/bmddonggala/gis-pemetaan-potensi-daerah.git)
+   git clone https://github.com/bmddonggala/gis-pemetaan-potensi-daerah.git
    cd gis-pemetaan-potensi-daerah
    ```
 2. **Jalankan Backend (`backend-gis`)**
