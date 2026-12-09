@@ -19,3 +19,13 @@ Aplikasi web *full-stack* untuk mengelola dan menampilkan peta interaktif potens
    ```bash
    git clone https://github.com/bmddonggala/gis-pemetaan-potensi-daerah.git
    cd gis-pemetaan-potensi-daerah
+```
+2. **Jalankan Backend (`backend-gis`)**
+   - Salin file konfigurasi `.env` (jika ada `.env.example`) dan sesuaikan pengaturan database MySQL.
+   - Masuk ke folder `backend-gis` lalu jalankan aplikasi GoLang.
+3. **Jalankan Frontend (`frontend-gis`)**
+   - Masuk ke folder `frontend-gis`, instal *dependencies* (`npm install`), lalu sesuaikan *base URL* API backend.
+   - Jalankan server pengembangan (`npm run dev`).
+
+## Lisensi
+Sesuaikan bagian ini dengan lisensi yang Anda gunakan (misalnya **MIT License**).
